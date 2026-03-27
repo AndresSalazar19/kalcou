@@ -1,0 +1,58 @@
+name: kalcou
+description: Fitness & nutrition tracker — offline-first, AI-powered plate estimation.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Local database (offline-first)
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.3
+
+  # Data classes
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # Camera & image (ephemeral — no disk writes)
+  camera: ^0.10.5+9
+  image_picker: ^1.1.2
+
+  # HTTP for AI API calls
+  http: ^1.2.1
+  dio: ^5.4.3+1
+
+  # Navigation
+  go_router: ^13.2.4
+
+  # UI
+  fl_chart: ^0.68.0
+  intl: ^0.19.0
+  flutter_animate: ^4.5.0
+  cached_network_image: ^3.3.1
+  google_generative_ai: ^0.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.11
+  riverpod_generator: 2.4.0
+  isar_generator: ^3.1.0+1
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
